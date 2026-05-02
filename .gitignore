@@ -26,3 +26,6 @@ client/build/
 # IDE
 *.swp
 *.swo
+
+# Local Claude context (not for version control)
+CLAUDE_CONTEXT.md
