@@ -100,7 +100,9 @@ typedef struct
 #define CONN_CE_LENGTH_MS(x) ((uint16_t)((x)/0.625f))
 /* USER CODE BEGIN EM */
 #if (CFG_DEBUG_APP_TRACE==0)
+#ifndef DT_INFO_MSG
 #define DT_INFO_MSG(...)  printf(__VA_ARGS__)
+#endif
 #endif
 /* USER CODE END EM */
 
