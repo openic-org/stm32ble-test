@@ -1,0 +1,10 @@
+Pin Name,Signal on Pin,GPIO output level,GPIO mode,GPIO Pull-up/Pull-down,Maximum output speed,Fast Mode,User Label,Modified
+PA3,DEBUG_SWCLK,n/a,Alternate Function Push Pull,Pull-down,Very High,n/a,,false
+PA2,DEBUG_SWDIO,n/a,Alternate Function Push Pull,Pull-up,Low,n/a,,false
+RF1,RADIO_RF1,n/a,n/a,n/a,n/a,n/a,,false
+PB13,RCC_OSC32_IN,n/a,n/a,n/a,n/a,n/a,,false
+PB12,RCC_OSC32_OUT,n/a,n/a,n/a,n/a,n/a,,false
+OSCIN,RCC_OSC_IN,n/a,n/a,n/a,n/a,n/a,,false
+OSCOUT,RCC_OSC_OUT,n/a,n/a,n/a,n/a,n/a,,false
+PB0,USART1_RX,n/a,Alternate Function Push Pull,No pull-up and no pull-down,Low,n/a,,false
+PA1,USART1_TX,n/a,Alternate Function Push Pull,No pull-up and no pull-down,Low,n/a,,false
